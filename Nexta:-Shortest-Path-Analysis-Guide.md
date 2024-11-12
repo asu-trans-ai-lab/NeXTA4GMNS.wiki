@@ -70,8 +70,8 @@ Visualizing the shortest path provides crucial insights into the network’s acc
 **Importance**: Verifying visualization accuracy ensures that the shortest path results are realistic and reliable. This process helps identify and resolve issues within the dataset, such as improper link configurations or network coding errors, ultimately enhancing the robustness of the model.
 
 ### 8. Additional Resources
-- [Nexta Documentation](https://github.com/path/to/nexta/documentation)
-- [Example Datasets](https://github.com/path/to/nexta/datasets)
-- [Nexta Wiki Home](https://github.com/path/to/nexta/wiki)
+- [Nexta Documentation](https://github.com/asu-trans-ai-lab/NeXTA4GMNS)
+- [Example Datasets](https://github.com/asu-trans-ai-lab/NeXTA4GMNS/tree/gh-pages/release)
+
 
 
